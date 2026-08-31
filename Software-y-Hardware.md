@@ -1,0 +1,1 @@
+En este proyecto se emplearon los siguientes elementos de hardware y software
