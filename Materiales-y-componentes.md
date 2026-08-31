@@ -12,14 +12,13 @@ Para desarrollar el prototipo del sistema IoT de detección de incendios se util
 | 1 | Sensor de humo y gas | MQ-2 | Detectar humo y gases inflamables como gas LP, metano y butano. |
 | 1 | Sensor de flama | KY-026 | Identificar radiación infrarroja relacionada con la presencia de una llama. |
 | 1 | Sensor de temperatura y humedad | DHT11 o DHT22 | Monitorear cambios de temperatura y humedad dentro de la vivienda. |
-| 1 | Alarma sonora | Buzzer activo | Emitir una señal audible cuando se detecte una condición de riesgo. |
-| 3 | Indicadores luminosos | LED verde, amarillo y rojo | Representar visualmente el estado normal, de advertencia o de peligro. |
+| Varios | Indicadores LED | LED verde, amarillo y rojo | Representar visualmente el estado normal, de advertencia o de peligro. |
 | 3 | Resistencias | 220 Ω | Limitar la corriente que circula por los LED. |
 | 1 | Protoboard | Tamaño mediano | Permitir la conexión temporal de los componentes sin necesidad de soldarlos. |
 | Varios | Cables de conexión | Jumper macho-macho y macho-hembra | Comunicar eléctricamente el ESP32 con los sensores y actuadores. |
-| 1 | Cable de alimentación | USB compatible con ESP32 | Programar y alimentar el microcontrolador. |
+| 1 | Cable de alimentación | USB compatible con ESP32 | Programar y alimentar el microcontrolador ESP32. |
 | 1 | Fuente de alimentación | 5 V regulados | Proporcionar energía estable al prototipo. |
-| 1 | Carcasa | Caja plástica con ventilación | Proteger los componentes sin impedir que los sensores analicen el ambiente. |
+| 1 | Casita | Replica a escala de un espacio de vivienda | Proteger los componentes permitiendo monitorear las variables replicando la función dentro de una vivienda. |
 
 ## Descripción de los componentes
 
@@ -57,26 +56,19 @@ La alarma local deberá funcionar aunque el sistema no tenga conexión a Interne
 
 ### Indicadores LED
 
-Los indicadores LED mostrarán el estado del sistema:
-
-- **LED verde:** funcionamiento normal.
-- **LED amarillo:** advertencia o lectura ambiental anormal.
-- **LED rojo:** posible situación de incendio y alarma activada.
+Los indicadores LED mostrarán el estado del sistema
 
 ## Materiales para montaje
 
 Además de los componentes electrónicos, se necesitarán los siguientes materiales:
 
 - Protoboard.
-- Cables jumper.
+- Cables jumper (Macho - Hembra / Hembra - Hembra / Macho - Macho)
 - Resistencias de 220 Ω.
 - Cable USB.
-- Fuente regulada de 5 V.
-- Cautín y soldadura, únicamente para la versión final.
-- Placa perforada o PCB, si se construye un montaje permanente.
-- Caja plástica con aberturas para ventilación.
-- Tornillos, separadores y cinta aislante.
-- Multímetro para verificar voltajes y continuidad.
+- Prototipo físico a escala de una vivienda o espacio departamental
+- Cinta Aislante
+- Multímetro para verificar voltajes
 
 ## Herramientas de software
 
@@ -85,8 +77,6 @@ Además de los componentes electrónicos, se necesitarán los siguientes materia
 | Arduino IDE | Programación y carga del código en el ESP32. |
 | Lenguaje C/C++ | Lectura de sensores y programación de la lógica de detección. |
 | Monitor serial | Visualización y comprobación de las mediciones durante las pruebas. |
-| Firebase, ThingSpeak o ThingsBoard | Almacenamiento y visualización remota de los datos. |
-| Fritzing | Elaboración del diagrama de conexiones del circuito. |
 | GitHub | Control de versiones, almacenamiento del código y documentación del proyecto. |
 
 La plataforma IoT definitiva será seleccionada de acuerdo con los requerimientos del proyecto. Para la primera versión se priorizarán la lectura de sensores y la activación de la alarma local.
@@ -96,11 +86,9 @@ La plataforma IoT definitiva será seleccionada de acuerdo con los requerimiento
 En versiones posteriores se podrían incorporar:
 
 - Pantalla OLED para mostrar las mediciones.
-- Módulo GSM para enviar mensajes cuando no exista Wi-Fi.
 - Memoria microSD para guardar información sin conexión.
 - Relé para controlar un extractor.
 - Batería de respaldo.
-- Sensor de monóxido de carbono.
 - Aplicación móvil para recibir notificaciones.
 - Cámara para comprobar visualmente la presencia de fuego.
 
