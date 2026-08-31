@@ -28,13 +28,54 @@ El ESP32 será el componente principal del sistema. Se encargará de leer los se
 
 Se seleccionó porque incorpora conexión Wi-Fi y Bluetooth, cuenta con entradas analógicas y digitales y posee suficiente capacidad para controlar varios sensores y actuadores. Su conectividad permitirá enviar las mediciones y alertas a una plataforma IoT.
 
-### Sensor MQ-2
+### Sensor MQ-135
 
-El MQ-2 permite identificar la presencia aproximada de humo y diferentes gases inflamables, como gas LP, metano y butano. Su función será advertir la existencia de humo o una posible fuga de gas dentro de la vivienda.
+**¿Qué es?**
 
-Este sensor requiere un periodo de calentamiento y calibración antes de obtener lecturas estables. Debido a que es un componente para prototipos, no sustituye a un detector de humo o gas certificado.
+> El sensor MQ-135 es un sensor utilizado para detectar cambios en la calidad del aire y la presencia de determinados gases. En este proyecto se utilizará para monitorear la concentración de humo dentro de una vivienda y detectar posibles indicios de incendio.
 
-> **Precaución:** el calentador del módulo MQ-2 normalmente requiere 5 V, mientras que las entradas del ESP32 trabajan con un máximo de 3.3 V. Antes de conectar su salida analógica se deberá revisar el módulo y utilizar un divisor de voltaje cuando sea necesario.
+**¿Cómo funciona?**
+
+> El sensor detecta cambios en la concentración de sustancias presentes en el aire y genera una señal eléctrica que puede ser interpretada por el ESP32.
+
+> Dentro del sistema, el sensor monitorea continuamente la concentración de humo. Los valores obtenidos son enviados al ESP32, que los adquiere y transmite hacia el equipo de monitoreo.
+
+**¿Cómo se implementaría?**
+
+> El sensor MQ-135 se conectará al módulo ESP32. El sensor realizará el monitoreo de la concentración de humo presente en el ambiente.
+
+> El ESP32 se encargará de adquirir la información proporcionada por el sensor y transmitirla hacia el equipo de monitoreo.
+
+**Entrada**
+
+> La entrada del sensor corresponde al aire del ambiente, en el cual se encuentran las sustancias y gases que serán detectados.
+
+**Salida**
+
+> La salida del sensor es una señal eléctrica que representa los cambios detectados en el ambiente. Esta información puede ser leída por el ESP32 para obtener los valores correspondientes a la concentración detectada.
+
+**Funciones y comandos utilizados**
+
+- `analogRead()`: permite realizar la lectura de una señal analógica proveniente del sensor.
+- `digitalRead()`: permite realizar la lectura de una señal digital del módulo.
+- `pinMode()`: permite configurar el pin del ESP32 como entrada.
+- `Serial.begin()`: inicia la comunicación serial.
+- `Serial.println()`: permite mostrar los valores obtenidos por el sensor.
+- `if`: permite comparar los valores obtenidos con los límites definidos.
+
+**Características**
+
+- Detecta determinados gases presentes en el aire.
+- Permite detectar cambios en la calidad del aire.
+- Permite monitorear la concentración de humo.
+- Cuenta con salida analógica.
+- Puede contar con salida digital.
+- Puede conectarse al ESP32.
+- Requiere un periodo de calentamiento para obtener lecturas más estables.
+
+**Función dentro del proyecto**
+
+> El sensor MQ-135 tiene como función monitorear la concentración de humo dentro de la vivienda. La información obtenida será adquirida por el ESP32 y transmitida hacia el equipo de monitoreo para identificar condiciones normales o posibles indicios de incendio.
 
 ### Sensor de flama KY-026
 
