@@ -4,10 +4,6 @@ Este proyecto consiste en el desarrollo de un sistema basado en el Internet de l
 
 El sistema empleará sensores para monitorear las condiciones del entorno. Cuando se identifique una situación de riesgo, se generará una alerta para advertir a los habitantes y permitir una respuesta rápida.
 
-**Objetivo general**
-
-Desarrollar un sistema IoT capaz de detectar condiciones relacionadas con un posible incendio en el hogar y emitir alertas oportunas para reducir riesgos y daños.
-
 **Funcionamiento General**
 
 1. Los sensores recopilan información del entorno.
