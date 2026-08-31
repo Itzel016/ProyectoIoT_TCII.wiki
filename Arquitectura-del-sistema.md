@@ -1,0 +1,1 @@
+Se presenta a continuación la arquitectura del sistema
