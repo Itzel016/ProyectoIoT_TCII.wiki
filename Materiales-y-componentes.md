@@ -1,0 +1,1 @@
+Estos son los elementos empleados en el proyecto
