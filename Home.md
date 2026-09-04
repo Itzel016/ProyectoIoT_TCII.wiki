@@ -12,59 +12,59 @@ La información recibida mediante MQTT será gestionada por un servidor desarrol
 
 Esta wiki contiene la documentación necesaria para comprender el análisis, diseño, desarrollo, implementación y funcionamiento del **Sistema IoT para la Detección de Incendios en el Interior de una Vivienda**. La información se encuentra organizada en diferentes secciones para facilitar la consulta de cada componente del proyecto.
 
-### 1. [[Introducción](https://chatgpt.com/c/Introduccion)](./Introduccion)
+### 1. [Introducción](https://chatgpt.com/c/Introduccion)
 
 Información general del proyecto, antecedentes, problemática, justificación, objetivo general y objetivos específicos.
 
-### 2. [[Análisis del problema](https://chatgpt.com/c/Analisis-del-problema)](./Analisis-del-problema)
+### 2. [Análisis del problema](https://chatgpt.com/c/Analisis-del-problema)
 
 Descripción de la problemática que se busca solucionar, necesidades identificadas, usuarios involucrados, alcance y limitaciones del sistema.
 
-### 3. [[Requerimientos](https://chatgpt.com/c/Requerimientos)](./Requerimientos)
+### 3. [Requerimientos](https://chatgpt.com/c/Requerimientos)
 
 Definición de los requerimientos funcionales y no funcionales, restricciones, características y condiciones que debe cumplir el sistema.
 
-### 4. [Arquitectura del sistema](https://github.com/Itzel016/ProyectoIoT_TCII/wiki/Arquitectura-del-sistema)]
+### 4. [Arquitectura del sistema](https://github.com/Itzel016/ProyectoIoT_TCII/wiki/Arquitectura-del-sistema)
 
 Descripción de la arquitectura general del sistema, componentes que lo conforman, flujo de información y comunicación entre sensores, ESP32, servidor, base de datos y aplicación web.
 
-### 5. [[Hardware](https://chatgpt.com/c/Hardware)](./Hardware)
+### 5. [Hardware](https://chatgpt.com/c/Hardware)
 
 Documentación de los componentes físicos utilizados en el prototipo, incluyendo **ESP32, BME680, MQ-2, KY-026, GPS NEO-6M, buzzer, LEDs, LCD 16x2**, conexiones y diagramas de circuitos.
 
-### 6. [[Software](https://chatgpt.com/c/Software)](./Software)
+### 6. [Software](https://chatgpt.com/c/Software)]
 
 Descripción del software utilizado para el desarrollo del proyecto, estructura del código del ESP32, procesamiento de datos, backend, base de datos y aplicación web.
 
-### 7. [[IoT y comunicación](https://chatgpt.com/c/IoT-y-comunicacion)](./IoT-y-comunicacion)
+### 7. [IoT y comunicación](https://chatgpt.com/c/IoT-y-comunicacion)
 
 Explicación de la comunicación IoT mediante **Wi-Fi y MQTT**, incluyendo el funcionamiento del broker MQTT, publicación y suscripción de mensajes, definición de *topics* y flujo de datos entre el ESP32 y el servidor.
 
-### 8. [[Monitoreo y alertas](https://chatgpt.com/c/Monitoreo-y-alertas)](./Monitoreo-y-alertas)
+### 8. [Monitoreo y alertas](https://chatgpt.com/c/Monitoreo-y-alertas)]
 
 Descripción del sistema de monitoreo, variables supervisadas, niveles de riesgo, generación de alertas locales mediante buzzer y LEDs, así como la visualización de eventos en la aplicación web.
 
-### 9. [[Pruebas](https://chatgpt.com/c/Pruebas)](./Pruebas)
+### 9. [Pruebas](https://chatgpt.com/c/Pruebas)
 
 Documentación de las pruebas realizadas al hardware y software, pruebas de comunicación MQTT, funcionamiento de los sensores, detección de condiciones de riesgo y resultados obtenidos.
 
-### 10. [[Evidencias](https://chatgpt.com/c/Evidencias)](./Evidencias)
+### 10. [Evidencias](https://chatgpt.com/c/Evidencias)
 
 Recopilación de fotografías, capturas de pantalla, diagramas, pruebas de funcionamiento y demás evidencias obtenidas durante el desarrollo del proyecto.
 
-### 11. [[Equipo de trabajo](https://chatgpt.com/c/Equipo-de-trabajo)](./Equipo-de-trabajo)
+### 11. [Equipo de trabajo](https://chatgpt.com/c/Equipo-de-trabajo)
 
 Información de los integrantes del proyecto, roles asignados, responsabilidades y actividades realizadas por cada participante.
 
-### 12. [[Desarrollo del proyecto](https://chatgpt.com/c/Desarrollo-del-proyecto)](./Desarrollo-del-proyecto)
+### 12. [Desarrollo del proyecto](https://chatgpt.com/c/Desarrollo-del-proyecto)
 
 Registro de las etapas de desarrollo, avances, actividades realizadas, implementación de componentes y evolución del sistema.
 
-### 13. [[Referencias](https://chatgpt.com/c/Referencias)](./Referencias)
+### 13. [Referencias](https://chatgpt.com/c/Referencias)
 
 Fuentes bibliográficas, documentación técnica, artículos, manuales y recursos consultados durante el desarrollo del proyecto.
 
----
+
 
 ### Estructura general del proyecto
 
