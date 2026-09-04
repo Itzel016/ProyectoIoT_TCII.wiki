@@ -25,7 +25,7 @@ Esta wiki contiene la documentación necesaria para comprender el análisis, dis
 
 Información general del proyecto, antecedentes, problemática, justificación, objetivo general y objetivos específicos.
 
-### 2. [Análisis del problema](https://github.com/Itzel016/ProyectoIoT_TCII.wiki.git)
+### 2. [Análisis del problema](https://github.com/Itzel016/ProyectoIoT_TCII/wiki/An%C3%A1lisis-del-problema)
 
 Descripción de la problemática que se busca solucionar, necesidades identificadas, usuarios involucrados, alcance y limitaciones del sistema.
 
