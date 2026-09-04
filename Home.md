@@ -61,7 +61,7 @@ Documentación de las pruebas realizadas al hardware y software, pruebas de comu
 
 Recopilación de fotografías, capturas de pantalla, diagramas, pruebas de funcionamiento y demás evidencias obtenidas durante el desarrollo del proyecto.
 
-### 11. [Equipo de trabajo](https://chatgpt.com/c/Equipo-de-trabajo)
+### 11. [Equipo de trabajo](https://github.com/Itzel016/ProyectoIoT_TCII/wiki/Equipo-de-trabajo)
 
 Información de los integrantes del proyecto, roles asignados, responsabilidades y actividades realizadas por cada participante.
 
