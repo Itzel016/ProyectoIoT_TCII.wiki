@@ -21,7 +21,7 @@ El propósito del proyecto es desarrollar una solución **IoT de bajo costo, fun
 
 Esta wiki contiene la documentación necesaria para comprender el análisis, diseño, desarrollo, implementación y funcionamiento del **Sistema IoT para la Detección de Incendios en el Interior de una Vivienda**. La información se encuentra organizada en diferentes secciones para facilitar la consulta de cada componente del proyecto.
 
-### 1. [Introducción](https://chatgpt.com/c/Introduccion)
+### 1. [Introducción](https://github.com/Itzel016/ProyectoIoT_TCII/wiki/Introducci%C3%B3n)
 
 Información general del proyecto, antecedentes, problemática, justificación, objetivo general y objetivos específicos.
 
