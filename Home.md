@@ -70,33 +70,6 @@ Fuentes bibliográficas, documentación técnica, artículos, manuales y recurso
 
  <img width="1030" height="2558" alt="image" src="https://github.com/user-attachments/assets/7b146a3e-d686-4399-87b7-c59b96b9930d" />
 
-### Flujo general de información
-
-```text
-Sensores
-   │
-   ▼
-ESP32
-   │
-   │ Wi-Fi
-   ▼
-Broker MQTT
-   │
-   │ Mensajes MQTT
-   ▼
-Servidor / Backend
-   │
-   ├──────────────► MySQL
-   │
-   ▼
-Aplicación Web
-   │
-   ▼
-Monitoreo y Alertas
-```
-
-Cada sección de esta Wiki contiene información detallada, diagramas, configuraciones, procedimientos, resultados y evidencias correspondientes a cada etapa del proyecto.
-
 
 ##  Importancia del sistema
 
