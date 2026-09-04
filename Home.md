@@ -2,11 +2,11 @@
 
 ##  Descripción del proyecto
 
-El **Sistema IoT para la Detección de Incendios en el Interior de una Vivienda** es una solución orientada a la identificación temprana de condiciones que puedan representar un riesgo de incendio dentro de un hogar.
+El Sistema IoT para la Detección de Incendios en el Interior de una Vivienda es un prototipo orientado al monitoreo continuo de las condiciones ambientales de una vivienda y a la detección temprana de posibles situaciones de incendio. El sistema integra un ESP32 como unidad principal de procesamiento, junto con un BME680 para medir temperatura, humedad, presión y calidad del aire, un MQ-2 para la detección de humo y determinados gases, y un sensor de llama KY-026 para identificar la presencia de fuego. Además, se incorpora un módulo GPS NEO-6M para obtener la ubicación geográfica asociada al sistema.
 
-El sistema integra **sensores, un microcontrolador y tecnologías de comunicación IoT** para monitorear variables ambientales como temperatura, humo y presencia de gases o llama. La información obtenida es procesada para determinar el nivel de riesgo y generar alertas cuando se detecten condiciones anormales.
+Los datos obtenidos por los sensores son procesados por el ESP32 y transmitidos mediante Wi-Fi hacia un servidor, utilizando tecnologías de comunicación orientadas a IoT. La información será almacenada y gestionada mediante una base de datos, mientras que una aplicación web desarrollada con HTML, CSS y JavaScript permitirá visualizar en tiempo real las variables monitoreadas, el estado de los sensores, el nivel de riesgo y el historial de eventos. En caso de detectar condiciones anormales, el sistema activará alertas locales mediante un buzzer y LEDs, además de notificar el evento en la interfaz web.
 
-Además de proporcionar una **alarma local**, el sistema busca permitir el monitoreo remoto mediante una plataforma o aplicación, de manera que el usuario pueda conocer el estado de la vivienda y recibir notificaciones ante una posible situación de emergencia.
+El propósito del proyecto es desarrollar una solución de bajo costo, funcional y escalable, que permita demostrar la aplicación de tecnologías IoT en la prevención y monitoreo de incendios dentro de una vivienda, integrando sensores, procesamiento de datos, comunicación inalámbrica, almacenamiento, visualización web y generación de alertas.
 
 ## Organización de la Wiki
 
