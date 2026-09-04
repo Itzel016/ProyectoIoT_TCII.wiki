@@ -24,7 +24,7 @@ Descripción de la problemática que se busca solucionar, necesidades identifica
 
 Definición de los requerimientos funcionales y no funcionales, restricciones, características y condiciones que debe cumplir el sistema.
 
-### 4. [[Arquitectura del sistema](https://chatgpt.com/c/Arquitectura-del-sistema)](./Arquitectura-del-sistema)
+### 4. [Arquitectura del sistema](https://github.com/Itzel016/ProyectoIoT_TCII/wiki/Arquitectura-del-sistema)]
 
 Descripción de la arquitectura general del sistema, componentes que lo conforman, flujo de información y comunicación entre sensores, ESP32, servidor, base de datos y aplicación web.
 
