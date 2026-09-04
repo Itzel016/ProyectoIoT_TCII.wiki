@@ -2,7 +2,7 @@
 
 ##  Descripción del proyecto
 
-El **Sistema IoT para la Detección de Incendios en el Interior de una Vivienda** es un prototipo orientado al monitoreo continuo de las condiciones ambientales de una vivienda y a la detección temprana de posibles situaciones de incendio. El sistema integra un **ESP32** como unidad principal de procesamiento y control, junto con un **BME680** para medir temperatura, humedad, presión y variaciones relacionadas con la calidad del aire, un **MQ-2** para la detección de humo y determinados gases, y un **sensor de llama KY-026** para identificar la presencia de una fuente de fuego. Además, se incorpora un **módulo GPS NEO-6M** para obtener las coordenadas geográficas asociadas al dispositivo y complementar la información del sistema.
+**FireAlert** es un prototipo orientado al monitoreo continuo de las condiciones ambientales de una vivienda y a la detección temprana de posibles situaciones de incendio. El sistema integra un **ESP32** como unidad principal de procesamiento y control, junto con un **BME680** para medir temperatura, humedad, presión y variaciones relacionadas con la calidad del aire, un **MQ-2** para la detección de humo y determinados gases, y un **sensor de llama KY-026** para identificar la presencia de una fuente de fuego. Además, se incorpora un **módulo GPS NEO-6M** para obtener las coordenadas geográficas asociadas al dispositivo y complementar la información del sistema.
 
 A partir de las lecturas obtenidas por los sensores, el ESP32 realiza un procesamiento inicial de los datos y determina el nivel de riesgo de acuerdo con las condiciones detectadas. El sistema utiliza diferentes variables y combinaciones de sensores para reducir la dependencia de una única medición y generar una respuesta ante condiciones que puedan ser compatibles con un posible incendio. Dependiendo del nivel de riesgo identificado, se podrán activar diferentes mecanismos de alerta y respuesta, permitiendo que el sistema no solo realice funciones de monitoreo, sino también de **actuación ante situaciones de emergencia**.
 
@@ -41,7 +41,7 @@ Descripción de la arquitectura general del sistema, componentes que lo conforma
 
 Documentación de los componentes físicos utilizados en el prototipo, incluyendo **ESP32, BME680, MQ-2, KY-026, GPS NEO-6M, buzzer, LEDs, LCD 16x2**, conexiones y diagramas de circuitos.
 
-### 6. [Software](https://chatgpt.com/c/Software)]
+### 6. [Software](https://chatgpt.com/c/Software)
 
 Descripción del software utilizado para el desarrollo del proyecto, estructura del código del ESP32, procesamiento de datos, backend, base de datos y aplicación web.
 
@@ -49,7 +49,7 @@ Descripción del software utilizado para el desarrollo del proyecto, estructura 
 
 Explicación de la comunicación IoT mediante **Wi-Fi y MQTT**, incluyendo el funcionamiento del broker MQTT, publicación y suscripción de mensajes, definición de *topics* y flujo de datos entre el ESP32 y el servidor.
 
-### 8. [Monitoreo y alertas](https://chatgpt.com/c/Monitoreo-y-alertas)]
+### 8. [Monitoreo y alertas](https://chatgpt.com/c/Monitoreo-y-alertas)
 
 Descripción del sistema de monitoreo, variables supervisadas, niveles de riesgo, generación de alertas locales mediante buzzer y LEDs, así como la visualización de eventos en la aplicación web.
 
