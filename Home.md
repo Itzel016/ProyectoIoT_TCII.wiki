@@ -1,0 +1,1 @@
+Sistema IoT para la detección de incendios en el interior de una vivienda.
