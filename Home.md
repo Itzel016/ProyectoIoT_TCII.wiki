@@ -68,26 +68,7 @@ Fuentes bibliográficas, documentación técnica, artículos, manuales y recurso
 
 ### Estructura general del proyecto
 
-```text
-                         SISTEMA IoT DE DETECCIÓN DE INCENDIOS
-                                      │
-                    ┌─────────────────┴─────────────────┐
-                    │                                   │
-                 HARDWARE                            SOFTWARE
-                    │                                   │
-          ┌─────────┼─────────┐                 ┌───────┼────────┐
-          │         │         │                 │       │        │
-        ESP32    Sensores    GPS             MQTT   Backend   Aplicación
-          │         │         │                 │       │       Web
-          │         │         │                 │       │        │
-          └─────────┴─────────┴───────┐         │       │        │
-                                      │         │       │        │
-                                    Wi-Fi ───► MQTT ──► Spring ─► HTML
-                                               Broker    Boot    CSS
-                                                          │      JS
-                                                          │
-                                                       MySQL
-```
+ <img width="1030" height="2558" alt="image" src="https://github.com/user-attachments/assets/7b146a3e-d686-4399-87b7-c59b96b9930d" />
 
 ### Flujo general de información
 
