@@ -549,48 +549,6 @@ Además de los componentes electrónicos, se utilizarán los siguientes material
 
 ---
 
-# Comunicación entre los componentes
-
-La comunicación general del sistema seguirá la siguiente arquitectura:
-
-```text
-┌──────────────────────────────┐
-│          SENSORES            │
-│                              │
-│ BME680   MQ-2   KY-026       │
-│ GPS NEO-6M                   │
-└──────────────┬───────────────┘
-               │
-               ▼
-┌──────────────────────────────┐
-│            ESP32             │
-│                              │
-│ Adquisición                  │
-│ Procesamiento                │
-│ Evaluación de riesgo         │
-│ Control de actuadores        │
-└──────────────┬───────────────┘
-               │ Wi-Fi
-               ▼
-┌──────────────────────────────┐
-│        MQTT BROKER           │
-└──────────────┬───────────────┘
-               │
-               ▼
-┌──────────────────────────────┐
-│       SPRING BOOT            │
-│          Backend             │
-│          REST API            │
-└──────────────┬───────────────┘
-               │
-        ┌──────┴──────┐
-        ▼             ▼
-   ┌─────────┐   ┌────────────┐
-   │  MySQL  │   │ Aplicación │
-   │         │   │    Web     │
-   └─────────┘   └────────────┘
-
-
 
 ## Referencia
 
