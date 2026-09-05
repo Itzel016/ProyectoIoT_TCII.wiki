@@ -39,7 +39,7 @@ Descripción de la arquitectura general del sistema, componentes que lo conforma
 
 ### 5. [Hardware y Software](https://github.com/Itzel016/ProyectoIoT_TCII/wiki/Hardware-y-Software)
 
-Documentación de los componentes físicos utilizados en el prototipo, incluyendo **ESP32, BME680, MQ-2, KY-026, GPS NEO-6M, buzzer, LEDs, LCD 16x2**, conexiones y diagramas de circuitos.
+Documentación de los componentes físicos utilizados en el prototipo, incluyendo **ESP32, BME680, MQ-2, KY-026, GPS NEO-6M, buzzer, LEDs, OLED 0.96"**, conexiones y diagramas de circuitos.
 Descripción del software utilizado para el desarrollo del proyecto, estructura del código del ESP32, procesamiento de datos, backend, base de datos y aplicación web.
 
 ### 6. [IoT y comunicación](https://github.com/Itzel016/ProyectoIoT_TCII/wiki/IoT-y-comunicaci%C3%B3n)
