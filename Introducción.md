@@ -1,36 +1,16 @@
-**Descripción del proyecto:**
+# 1. Introducción
 
-Este proyecto consiste en el desarrollo de un sistema basado en el Internet de las Cosas (IoT), diseñado para detectar oportunamente posibles incendios dentro de una vivienda.
+En los últimos años, el desarrollo de tecnologías relacionadas con el **Internet de las Cosas (IoT)** ha permitido integrar sensores, dispositivos electrónicos y sistemas de comunicación para realizar tareas de monitoreo y control de diferentes entornos. Estas tecnologías permiten recopilar información del ambiente, procesarla y transmitirla hacia sistemas capaces de almacenarla, analizarla y presentarla al usuario en tiempo real. Su aplicación en sistemas de seguridad y prevención representa una alternativa para mejorar la capacidad de respuesta ante diferentes situaciones de riesgo.
 
-El sistema empleará sensores para monitorear las condiciones del entorno. Cuando se identifique una situación de riesgo, se generará una alerta para advertir a los habitantes y permitir una respuesta rápida.
+Los incendios en el interior de viviendas representan un riesgo importante debido a que pueden generarse y propagarse rápidamente antes de que sean identificados por las personas que se encuentran dentro del inmueble. Factores como el humo, el incremento de temperatura, la presencia de determinados gases o una fuente de llama pueden ser indicadores de una situación potencialmente peligrosa. Por esta razón, resulta importante contar con mecanismos capaces de realizar un monitoreo constante y generar alertas de manera oportuna.
 
-**Funcionamiento General**
+A partir de esta problemática se propone el desarrollo del **Sistema IoT para la Detección de Incendios en el Interior de una Vivienda**, un prototipo que integra sensores ambientales, un microcontrolador ESP32, comunicación inalámbrica mediante Wi-Fi y el protocolo MQTT para la transmisión de información. El sistema utiliza un **BME680, MQ-2 y KY-026** para obtener diferentes indicadores relacionados con las condiciones ambientales y posibles situaciones de incendio, mientras que un **GPS NEO-6M** permite obtener la ubicación geográfica asociada al dispositivo.
 
-1. Los sensores recopilan información del entorno.
-2. El microcontrolador procesa los datos recibidos.
-3. El sistema determina si existe una condición de riesgo.
-4. Si se detecta un posible incendio, se activa una alerta.
-5. La información puede ser consultada mediante una plataforma conectada a Internet.
+El ESP32 funciona como el elemento central encargado de adquirir y procesar las lecturas de los sensores, evaluar las condiciones detectadas y determinar un nivel de riesgo. De acuerdo con dicho nivel, el sistema puede generar alertas mediante un **buzzer, LEDs y una pantalla LCD**, así como activar mecanismos de respuesta mediante **una bomba de agua conectada a aspersores y servomotores destinados a representar la apertura o cierre de puertas**. De esta manera, el proyecto incorpora tanto mecanismos de detección como elementos de actuación.
 
-## Características principales
+Para la comunicación entre el dispositivo y los servicios de software se emplea **MQTT (Message Queuing Telemetry Transport)** mediante un modelo de publicación y suscripción. Los datos generados por el ESP32 son enviados a un broker MQTT y posteriormente procesados por un backend desarrollado con **Spring Boot**. El backend se encarga de gestionar la información, aplicar la lógica correspondiente, almacenar las mediciones y eventos en una base de datos **MySQL**, y proporcionar una **API REST** para permitir el acceso a los datos desde otros componentes del sistema.
 
-- Monitoreo de las condiciones del hogar.
-- Detección de situaciones relacionadas con incendios.
-- Procesamiento de información mediante un microcontrolador.
-- Activación de alertas.
-- Conectividad mediante tecnologías IoT.
-- Consulta remota de la información.
+Como medio de interacción con el usuario se desarrolla una **aplicación web utilizando HTML, CSS y JavaScript**, desde la cual será posible visualizar el estado de los sensores, las mediciones ambientales, el nivel de riesgo, la ubicación del dispositivo, el historial de eventos y las alertas generadas. Asimismo, la aplicación podrá permitir el envío de comandos hacia determinados actuadores mediante la API REST, Spring Boot y MQTT, estableciendo una comunicación bidireccional entre la interfaz web y el dispositivo físico.
 
-## Contenido de la Wiki
+En conjunto, el proyecto busca demostrar la integración de diferentes tecnologías para desarrollar un sistema IoT capaz de **monitorear, detectar, alertar, registrar y responder ante posibles situaciones de riesgo** dentro de una vivienda. El prototipo tiene un propósito principalmente académico y demostrativo, y busca proporcionar una arquitectura modular que pueda ser ampliada posteriormente con nuevos sensores, actuadores, mecanismos de comunicación o funcionalidades de monitoreo.
 
-- [Planteamiento del problema](Planteamiento-del-problema)
-- [Objetivos](Objetivos)
-- [Materiales y componentes](Materiales-y-componentes)
-- [Arquitectura del sistema](Arquitectura-del-sistema)
-- [Desarrollo del proyecto](Desarrollo-del-proyecto)
-- [Pruebas y resultados](Pruebas-y-resultados)
-- [Integrantes del equipo](Integrantes-del-equipo)
-
-## Estado del proyecto
-
-Actualmente, el proyecto se encuentra en la etapa de planeación y definición de los componentes necesarios para su desarrollo.
