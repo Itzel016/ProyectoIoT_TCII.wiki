@@ -1,4 +1,3 @@
-# 1. Introducción
 
 En los últimos años, el desarrollo de tecnologías relacionadas con el **Internet de las Cosas (IoT)** ha permitido integrar sensores, dispositivos electrónicos y sistemas de comunicación para realizar tareas de monitoreo y control de diferentes entornos. Estas tecnologías permiten recopilar información del ambiente, procesarla y transmitirla hacia sistemas capaces de almacenarla, analizarla y presentarla al usuario en tiempo real. Su aplicación en sistemas de seguridad y prevención representa una alternativa para mejorar la capacidad de respuesta ante diferentes situaciones de riesgo.
 
