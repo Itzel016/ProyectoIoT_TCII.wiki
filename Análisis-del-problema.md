@@ -67,3 +67,7 @@ El proyecto contempla el desarrollo de un **prototipo funcional a escala** capaz
 El sistema permitirá generar alertas locales y ejecutar acciones mediante actuadores ante determinadas condiciones definidas durante el desarrollo. También permitirá consultar información histórica y controlar determinadas funciones desde la aplicación web.
 
 El prototipo se plantea con fines **académicos y demostrativos**. Los mecanismos de aspersión y actuación representan una respuesta experimental a las condiciones detectadas y no sustituyen sistemas profesionales certificados de detección, alarma o extinción de incendios.
+
+## 1.7 Hipótesis
+
+La incorporación de diversos sensores ambientales dentro de un sistema IoT basado en el uso de una ESP32, facilitará la identificación de situaciones ambientales que podrían provocar un incendio en el interior de una vivienda, además de activar alertas y generar respuestas de manera automática. Al integrar funciones programadas como las mediciones de temperatura, humo, gases, así como la detección de fuego, el prototipo experimental podrá evaluar diferentes grados de riesgo y enviar la información de manera oportuna al usuario que gestione el sistema a través a una aplicación web a través del protocolo MQTT, disminuyendo la necesidad de depender únicamente de un solo indicador de detección
