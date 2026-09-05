@@ -42,9 +42,9 @@ Como mecanismos de respuesta se utilizarán **LED, buzzer, pantalla OLED, servom
 
 ### ¿Qué es?
 
-El **ESP32 DevKit V1** es una placa de desarrollo basada en el microcontrolador ESP32. Será el componente central del sistema, ya que se encargará de adquirir información de los sensores, procesarla y controlar los actuadores.
-
-Una de sus principales ventajas para este proyecto es que incorpora **conectividad Wi-Fi**, lo que permite establecer comunicación con los servicios IoT y con el servidor encargado del almacenamiento y visualización de información.
+El NodeMCU ESP32, de la misma familia que el ESP8266, es un dispositivo muy útil para proyectos de IoT, debido a su capacidad para conectarse a Internet a través de WiFi u otros dispositivos, a través de Bluetooth, ya integrados en la placa. La potencia de procesamiento del ESP32 es impresionante, con tres núcleos en su procesador. 
+La placa cuenta con un procesador Xtensa® Dual-Core LX6 de 32 bits, que opera a una velocidad máxima de reloj de 240 MHz. Dispone de 448 Kbytes de memoria ROM y 520 Kbytes de memoria RAM. En cuanto a conectividad inalámbrica, maneja un ancho de banda de 2.4 GHz para conectividad a Wi-Fi. Asimismo, incluye conectividad Bluetooth BLE 4.2, lo que permite comunicación de baja energía con otros dispositivos compatibles.
+Para la alimentación y comunicación, la placa dispone de un conector micro USB y soporta un rango de voltaje de funcionamiento entre 4.5 y 9 V, sin embargo, se recomienda trabajar con reguladores de voltaje para mantener estabilidad y evitar daños. También cuenta con 11 puertos GPIO, que pueden configurarse con diversas funciones como una señal de Modulación de Ancho de Pulso (PWM o por las siglas en inglés, Pulse Width Modulation), así como un Circuito Inter-Integrado (I2C por las siglas en inglés, Inter-Integrated Circuit) y una Interfaz Periférica en Serie (SPI o del inglés, Serial Peripheral Interface), entre otras. Por último, incluye un ADC, lo que la hace adecuada para proyectos que requieren la lectura de señales analógicas. 
 
 ### ¿Cómo funciona?
 
@@ -83,6 +83,8 @@ La comunicación con el servidor se realizará mediante Wi-Fi y MQTT.
 ### Función dentro del proyecto
 
 > El ESP32 será el núcleo de procesamiento y control del sistema. Su función será integrar los diferentes sensores, analizar las condiciones ambientales, determinar el nivel de riesgo, generar alertas y ejecutar acciones de respuesta.
+
+<img width="645" height="374" alt="image" src="https://github.com/user-attachments/assets/e3dc79da-c6ec-4249-8039-92741d84da81" />
 
 ---
 
