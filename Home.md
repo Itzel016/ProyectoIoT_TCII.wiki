@@ -46,27 +46,7 @@ Descripción del software utilizado para el desarrollo del proyecto, estructura 
 
 Explicación de la comunicación IoT mediante **Wi-Fi y MQTT**, incluyendo el funcionamiento del broker MQTT, publicación y suscripción de mensajes, definición de *topics* y flujo de datos entre el ESP32 y el servidor.
 
-### 7. [Monitoreo y alertas](https://github.com/Itzel016/ProyectoIoT_TCII/wiki/Monitoreo-y-Alertas)
-
-Descripción del sistema de monitoreo, variables supervisadas, niveles de riesgo, generación de alertas locales mediante buzzer y LEDs, así como la visualización de eventos en la aplicación web.
-
-### 8. [Pruebas](https://github.com/Itzel016/ProyectoIoT_TCII/wiki/Pruebas)
-
-Documentación de las pruebas realizadas al hardware y software, pruebas de comunicación MQTT, funcionamiento de los sensores, detección de condiciones de riesgo y resultados obtenidos.
-
-### 9. [Evidencias](https://github.com/Itzel016/ProyectoIoT_TCII/wiki/Evidencias)
-
-Recopilación de fotografías, capturas de pantalla, diagramas, pruebas de funcionamiento y demás evidencias obtenidas durante el desarrollo del proyecto.
-
-### 10. [Equipo de trabajo](https://github.com/Itzel016/ProyectoIoT_TCII/wiki/Equipo-de-trabajo)
-
-Información de los integrantes del proyecto, roles asignados, responsabilidades y actividades realizadas por cada participante.
-
-### 11. [Desarrollo del proyecto](https://github.com/Itzel016/ProyectoIoT_TCII/wiki/Desarrollo-del-proyecto)
-
-Registro de las etapas de desarrollo, avances, actividades realizadas, implementación de componentes y evolución del sistema.
-
-### 12. [Referencias](https://github.com/Itzel016/ProyectoIoT_TCII/wiki/Referencias)
+### 7. [Referencias](https://github.com/Itzel016/ProyectoIoT_TCII/wiki/Referencias)
 
 Fuentes bibliográficas, documentación técnica, artículos, manuales y recursos consultados durante el desarrollo del proyecto.
 
