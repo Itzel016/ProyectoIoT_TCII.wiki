@@ -8,7 +8,7 @@ La información recopilada no permanece únicamente dentro del ESP32, sino que s
 
 Además del monitoreo, el sistema incluye actuadores que pueden ejecutar diferentes acciones de respuesta, como activar una bomba de agua, encender indicadores visuales, emitir una alerta sonora o mover servomotores para representar la apertura de puertas.
 
-## Elementos que participan en la comunicación
+## 2. Elementos que participan en la comunicación
 
 La comunicación del sistema estará formada por diferentes componentes electrónicos y de software. Cada uno participará en la recopilación, transmisión, procesamiento o visualización de la información.
 
@@ -28,7 +28,7 @@ De manera general, los elementos que participarán en la comunicación serán:
 
 La manera específica en que se comunicarán estos componentes se definirá conforme avance el desarrollo y se realicen las primeras pruebas del prototipo.
 
-## Función del ESP32 dentro del sistema
+## 3. Función del ESP32 dentro del sistema
 
 El ESP32 funcionará como la unidad central de la parte electrónica del proyecto. Su función será recibir las señales generadas por los sensores, procesar inicialmente las mediciones y establecer una conexión con los servicios externos mediante Wi-Fi.
 
