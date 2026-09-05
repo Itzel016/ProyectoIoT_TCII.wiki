@@ -1,2 +1,3 @@
-Se presenta a continuación la arquitectura del sistema
-<img width="338" height="551" alt="image" src="https://github.com/user-attachments/assets/0715ad16-59b5-4571-ae03-7826a8b5d7b4" />
+La arquitectura del Sistema IoT para la Detección de Incendios en el Interior de una Vivienda define la organización e interacción de los componentes de hardware y software que conforman la solución. El sistema se estructura en diferentes niveles que permiten la captura de datos mediante sensores, su procesamiento en el ESP32, la comunicación a través de Wi-Fi y MQTT, el almacenamiento de información en una base de datos y su visualización mediante una aplicación web. Además, la arquitectura contempla la comunicación en sentido inverso para permitir el control remoto de los actuadores, como el aspersor, los servomotores y las señales de alerta. Esta organización permite que cada componente tenga una función específica y facilita la integración, mantenimiento y posible ampliación del sistema.
+
+<img width="500" height="800" alt="image" src="https://github.com/user-attachments/assets/0715ad16-59b5-4571-ae03-7826a8b5d7b4" />
