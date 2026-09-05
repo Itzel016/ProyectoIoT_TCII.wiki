@@ -133,6 +133,8 @@ El BME680 se conectará al ESP32 mediante el protocolo I2C. El microcontrolador 
 
 > **Consideración:** la medición de gas del BME680 no debe interpretarse como una medición certificada de concentración de humo o monóxido de carbono.
 
+<img width="563" height="336" alt="image" src="https://github.com/user-attachments/assets/02fce601-9ce0-4e65-8c3f-fbe5c30e9a95" />
+
 ---
 
 ## Sensor MQ-2
@@ -185,6 +187,8 @@ El MQ-2 se conectará a una entrada del ESP32. El microcontrolador realizará le
 - `Serial.println()`
 - Condiciones `if`.
 
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/9fab878e-4737-46e2-9b5c-992036c91684" />
+
 ---
 
 ## Sensor de flama KY-026
@@ -224,6 +228,8 @@ El sensor será colocado dentro del prototipo de vivienda de manera que tenga un
 
 > No se utilizará como único mecanismo de detección.
 
+<img width="780" height="780" alt="image" src="https://github.com/user-attachments/assets/9652eb92-3fe4-47c2-ac86-86c5b3b9eb50" />
+
 ---
 
 ## Módulo GPS NEO-6M
@@ -254,9 +260,11 @@ El NEO-6M estará conectado al ESP32 mediante sus líneas de comunicación seria
 
 > El GPS permitirá asociar las alertas y mediciones con una ubicación geográfica. Debido a que el prototipo representa una vivienda fija, su función principal será proporcionar la ubicación de la vivienda o dispositivo, y no determinar en qué habitación se encuentra el incendio.
 
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/38757863-b6d3-47d0-878f-f7ecdf6f8d9c" />
+
 ---
 
-## Pantalla LCD 16x2 I2C
+## Pantalla OLED 0.96" I2C
 
 ### ¿Qué es?
 
@@ -288,6 +296,8 @@ La pantalla se instalará en una posición visible del prototipo para mostrar in
 
 > El LCD proporcionará una interfaz local para consultar el estado del sistema sin depender de la aplicación web.
 
+<img width="2000" height="2000" alt="image" src="https://github.com/user-attachments/assets/9e93e044-a89e-4702-a1f5-a562eec3ab3c" />
+
 ---
 
 ## Buzzer
@@ -318,6 +328,8 @@ También podrá utilizarse durante las pruebas para verificar el funcionamiento 
 
 > El buzzer funcionará como mecanismo de alerta local ante la detección de condiciones compatibles con un posible incendio.
 
+<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/40571deb-3011-4a47-b136-da6b4e26e13e" />
+
 ---
 
 ## Indicadores LED
@@ -338,29 +350,7 @@ Cada LED se conectará al ESP32 mediante una resistencia de **220 Ω**. El micro
 
 > Los LED permitirán identificar rápidamente el estado del sistema sin necesidad de consultar la pantalla LCD o la aplicación web.
 
----
-
-## Pulsador
-
-### ¿Qué es?
-
-El pulsador es un dispositivo de entrada que permite al usuario enviar una acción manual al sistema.
-
-### ¿Cómo se implementará?
-
-Se conectará a una entrada digital del ESP32 y podrá utilizarse para realizar pruebas, silenciar una alarma o restablecer determinado estado del sistema, dependiendo de la lógica implementada.
-
-### Entrada
-
-- Acción física del usuario.
-
-### Salida
-
-- Señal digital hacia el ESP32.
-
-### Función dentro del proyecto
-
-> El pulsador permitirá interactuar directamente con el prototipo y facilitará las pruebas de los mecanismos de alarma y respuesta.
+<img width="268" height="270" alt="image" src="https://github.com/user-attachments/assets/f01eadde-8a1b-40b2-948a-abc2f6836101" />
 
 ---
 
@@ -389,6 +379,8 @@ Se utilizarán servomotores para representar el movimiento de puertas dentro de 
 ### Función dentro del proyecto
 
 > Los servomotores representarán mecanismos automatizados de apertura o cierre dentro de la vivienda, permitiendo demostrar cómo el sistema puede ejecutar acciones físicas ante determinadas condiciones.
+
+<img width="1421" height="1175" alt="image" src="https://github.com/user-attachments/assets/2ce82c8a-a8c7-4771-8d0f-19867b6d00ad" />
 
 ---
 
@@ -423,6 +415,8 @@ El ESP32 controlará su activación mediante un **elemento de conmutación**, co
 
 > **Importante:** este mecanismo es únicamente demostrativo y no constituye un sistema real de extinción de incendios.
 
+<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/e358d7d0-52b2-4fba-aec0-8b1d30872373" />
+
 ---
 
 ## Sistema de aspersión
@@ -451,6 +445,8 @@ El sistema se instalará dentro o sobre la vivienda a escala, buscando represent
 
 > El sistema de aspersión permitirá demostrar visualmente la capacidad del prototipo para activar un mecanismo de respuesta cuando se detecten condiciones de riesgo.
 
+<img width="322" height="322" alt="image" src="https://github.com/user-attachments/assets/b563e45d-0117-4b28-8df3-5c9273a6626c" />
+
 ---
 
 ## Resistencias de 220 Ω
@@ -460,6 +456,8 @@ Las resistencias de **220 Ω** serán utilizadas principalmente para limitar la 
 ### Función dentro del proyecto
 
 > Su función es proteger los LED y las salidas del ESP32, evitando que circule una corriente excesiva durante su funcionamiento.
+
+<img width="391" height="291" alt="image" src="https://github.com/user-attachments/assets/9c9aa168-92f6-4b55-9201-c5794764b4b1" />
 
 ---
 
@@ -471,6 +469,8 @@ La protoboard permitirá realizar las conexiones eléctricas del prototipo sin n
 
 > Facilitará el montaje, modificación y prueba de los sensores y actuadores durante el desarrollo del sistema.
 
+<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/7304eed9-42c5-42da-8c0f-49ae6d4ebb66" />
+
 ---
 
 ## Cables jumper
@@ -481,6 +481,8 @@ Se utilizarán cables jumper **macho-macho, macho-hembra y hembra-hembra**, depe
 
 > Permitirán realizar las conexiones eléctricas entre el ESP32, sensores, actuadores, pantalla y módulos adicionales.
 
+<img width="291" height="289" alt="image" src="https://github.com/user-attachments/assets/2b6b3ae5-bdab-4001-8948-374695015e8d" />
+
 ---
 
 ## Fuente de alimentación
@@ -490,6 +492,8 @@ La fuente de alimentación proporcionará la energía necesaria para el funciona
 Debido a que la bomba y algunos actuadores pueden requerir más corriente que la que puede proporcionar directamente el ESP32, se deberá considerar una alimentación independiente o una fuente con capacidad suficiente.
 
 > **Precaución:** las tierras de las fuentes utilizadas para los diferentes módulos deberán conectarse de forma adecuada cuando sea necesario para compartir las señales de control.
+
+<img width="429" height="304" alt="image" src="https://github.com/user-attachments/assets/be923743-c14c-47c8-8281-901a8f5aa6f7" />
 
 ---
 
