@@ -4,7 +4,7 @@ Para desarrollar el prototipo del **Sistema IoT para la Detección de Incendios 
 
 El sistema integra sensores de **temperatura, humedad, presión, calidad del aire, humo, gases y presencia de flama**, además de un módulo GPS para obtener la ubicación geográfica del dispositivo. La información será procesada por un **ESP32**, que determinará el nivel de riesgo y controlará los diferentes actuadores.
 
-Como mecanismos de respuesta se utilizarán **LED, buzzer, pantalla LCD, servomotores y una bomba de agua conectada a un sistema de aspersión**, permitiendo representar diferentes acciones ante una posible situación de incendio.
+Como mecanismos de respuesta se utilizarán **LED, buzzer, pantalla OLED, servomotores y una bomba de agua conectada a un sistema de aspersión**, permitiendo representar diferentes acciones ante una posible situación de incendio.
 
 > **Nota:** El prototipo tiene fines académicos y demostrativos. Los sensores utilizados no sustituyen detectores de humo, gas o sistemas contra incendios certificados para una vivienda real.
 
@@ -19,7 +19,7 @@ Como mecanismos de respuesta se utilizarán **LED, buzzer, pantalla LCD, servomo
 | 1 | Sensor de humo y gases | MQ-2 | Detectar cambios asociados con humo y determinados gases combustibles o inflamables. |
 | 1 | Sensor de flama | KY-026 | Detectar radiación infrarroja asociada con la presencia de una llama. |
 | 1 | Módulo GPS | NEO-6M | Obtener las coordenadas geográficas del dispositivo. |
-| 1 | Pantalla | LCD 16x2 I2C | Mostrar localmente las mediciones, estado del sistema y nivel de riesgo. |
+| 1 | Pantalla | OLED 0.96" I2C | Mostrar localmente las mediciones, estado del sistema y nivel de riesgo. |
 | 1 | Buzzer | Buzzer activo | Generar una alarma sonora ante condiciones de riesgo. |
 | 3 | Indicadores LED | Verde, amarillo y rojo | Representar visualmente los diferentes niveles de riesgo. |
 | 1 | Pulsador | Push button | Permitir realizar pruebas y silenciar o restablecer la alarma según la lógica implementada. |
@@ -583,6 +583,8 @@ La comunicación general del sistema seguirá la siguiente arquitectura:
    │  MySQL  │   │ Aplicación │
    │         │   │    Web     │
    └─────────┘   └────────────┘
+
+
 
 ## Referencia
 
