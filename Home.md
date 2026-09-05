@@ -37,27 +37,24 @@ Definición de los requerimientos funcionales y no funcionales, restricciones, c
 
 Descripción de la arquitectura general del sistema, componentes que lo conforman, flujo de información y comunicación entre sensores, ESP32, servidor, base de datos y aplicación web.
 
-### 5. [Hardware](https://chatgpt.com/c/Hardware)
+### 5. [Hardware y Software](https://github.com/Itzel016/ProyectoIoT_TCII/wiki/Hardware-y-Software)
 
 Documentación de los componentes físicos utilizados en el prototipo, incluyendo **ESP32, BME680, MQ-2, KY-026, GPS NEO-6M, buzzer, LEDs, LCD 16x2**, conexiones y diagramas de circuitos.
-
-### 6. [Software](https://chatgpt.com/c/Software)
-
 Descripción del software utilizado para el desarrollo del proyecto, estructura del código del ESP32, procesamiento de datos, backend, base de datos y aplicación web.
 
-### 7. [IoT y comunicación](https://chatgpt.com/c/IoT-y-comunicacion)
+### 6. [IoT y comunicación](https://github.com/Itzel016/ProyectoIoT_TCII/wiki/IoT-y-comunicaci%C3%B3n)
 
 Explicación de la comunicación IoT mediante **Wi-Fi y MQTT**, incluyendo el funcionamiento del broker MQTT, publicación y suscripción de mensajes, definición de *topics* y flujo de datos entre el ESP32 y el servidor.
 
-### 8. [Monitoreo y alertas](https://chatgpt.com/c/Monitoreo-y-alertas)
+### 7. [Monitoreo y alertas](https://github.com/Itzel016/ProyectoIoT_TCII/wiki/Monitoreo-y-Alertas)
 
 Descripción del sistema de monitoreo, variables supervisadas, niveles de riesgo, generación de alertas locales mediante buzzer y LEDs, así como la visualización de eventos en la aplicación web.
 
-### 9. [Pruebas](https://chatgpt.com/c/Pruebas)
+### 9. [Pruebas](https://github.com/Itzel016/ProyectoIoT_TCII/wiki/Pruebas)
 
 Documentación de las pruebas realizadas al hardware y software, pruebas de comunicación MQTT, funcionamiento de los sensores, detección de condiciones de riesgo y resultados obtenidos.
 
-### 10. [Evidencias](https://chatgpt.com/c/Evidencias)
+### 10. [Evidencias](https://github.com/Itzel016/ProyectoIoT_TCII/wiki/Evidencias)
 
 Recopilación de fotografías, capturas de pantalla, diagramas, pruebas de funcionamiento y demás evidencias obtenidas durante el desarrollo del proyecto.
 
@@ -65,11 +62,11 @@ Recopilación de fotografías, capturas de pantalla, diagramas, pruebas de funci
 
 Información de los integrantes del proyecto, roles asignados, responsabilidades y actividades realizadas por cada participante.
 
-### 12. [Desarrollo del proyecto](https://chatgpt.com/c/Desarrollo-del-proyecto)
+### 12. [Desarrollo del proyecto](https://github.com/Itzel016/ProyectoIoT_TCII/wiki/Desarrollo-del-proyecto)
 
 Registro de las etapas de desarrollo, avances, actividades realizadas, implementación de componentes y evolución del sistema.
 
-### 13. [Referencias](https://chatgpt.com/c/Referencias)
+### 13. [Referencias](https://github.com/Itzel016/ProyectoIoT_TCII/wiki/Referencias)
 
 Fuentes bibliográficas, documentación técnica, artículos, manuales y recursos consultados durante el desarrollo del proyecto.
 
