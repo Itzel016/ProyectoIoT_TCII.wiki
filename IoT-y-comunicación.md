@@ -46,6 +46,7 @@ La utilización de una red sin cables eliminará la obligación de tener una con
 
 MQTT (Message Queuing Telemetry Transport) es un protocolo de comunicación utilizado en sistemas de Internet de las Cosas. Se caracteriza por utilizar mensajes pequeños y requerir pocos recursos para su funcionamiento, lo cual es más fácil de integrar especialmente en dispositivos como el ESP32.
 
-En el proyecto, MQTT podrá utilizarse para transportar las mediciones y eventos generados por el prototipo. También permitirá enviar instrucciones relacionadas con el control de los actuadores.
+En el proyecto, MQTT podrá utilizarse para enviar las mediciones y datos que vaya recolectando el prototipo, al igual que puede enviar instrucciones relacionadas con el control de los actuadores.
 
-La estructura definitiva de los mensajes, los canales de comunicación y la frecuencia de envío se establecerá durante la etapa de diseño e implementación. Esto permitirá adaptarlos a las necesidades reales del sistema y a los resultados obtenidos durante las pruebas.
+Su funcionamiento se basa en un modelo de publicación y suscripción. Esto quiere decir que el ESP32 podrá publicar los datos obtenidos en diferentes canales de comunicación, mientras que el servidor estará suscrito para recibirlos, y entre ambos enlaces se encontrará un broker MQTT, encargado de recibir los mensajes y entregarlos a los dispositivos o servicios correspondientes.
+
