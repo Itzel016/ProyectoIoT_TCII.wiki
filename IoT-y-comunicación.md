@@ -35,3 +35,9 @@ El ESP32 funcionará como la unidad central de la parte electrónica del proyect
 Además de transmitir la información, el ESP32 podrá controlar los actuadores incluidos en el prototipo, y dependiendo de las condiciones detectadas, podrá encender indicadores, activar una alerta sonora, mostrar mensajes en la pantalla LCD, controlar la bomba de agua o mover los servomotores.
 
 La conexión inalámbrica que viene integrada con del ESP32 permite utilizarlo en aplicaciones IoT sin incorporar un módulo Wi-Fi adicional, es por ello que sirve como una alternativa adecuada para desarrollar un sistema de monitoreo experimental y de manera académica.
+
+## 4. Empleo de la comunicación Wi-Fi
+
+La comunicación a través de Wi-Fi facilitará la vinculación del ESP32 con el sistema software del proyecto. Esta vinculación permitirá el envío de los datos recogidos y la recepción de comandos relacionados con los dispositivos de control.
+
+La utilización de una red sin cables eliminará la obligación de tener una conexión física entre el prototipo y el servidor. Esto permitirá colocar el aparato en varias ubicaciones dentro del espacio de prueba, siempre que haya señal de la red. Sin embargo, la función remota dependerá de la calidad de la conexión Wi-Fi (Dependiendo de la intensidad así como la calidad de conexión), se prevé que las funciones esenciales de detección y aviso local seguirán funcionando desde el ESP32, incluso ante una falla momentánea de la conexión.
