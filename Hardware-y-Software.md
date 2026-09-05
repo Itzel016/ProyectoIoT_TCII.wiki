@@ -1,139 +1,85 @@
-Estos son los elementos empleados en el proyecto
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>Materiales y componentes</h1><p>Para desarrollar el prototipo del <strong>Sistema IoT para la Detección de Incendios en el Interior de una Vivienda</strong>, se utilizarán diferentes componentes electrónicos destinados a la adquisición de variables ambientales, procesamiento de información, generación de alertas y ejecución de acciones de respuesta.</p><p>El sistema integra sensores de <strong>temperatura, humedad, presión, calidad del aire, humo, gases y presencia de flama</strong>, además de un módulo GPS para obtener la ubicación geográfica del dispositivo. La información será procesada por un <strong>ESP32</strong>, que determinará el nivel de riesgo y controlará los diferentes actuadores.</p><p>Como mecanismos de respuesta se utilizarán <strong>LED, buzzer, pantalla LCD, servomotores y una bomba de agua conectada a un sistema de aspersión</strong>, permitiendo representar diferentes acciones ante una posible situación de incendio.</p><blockquote><p><strong>Nota:</strong> El prototipo tiene fines académicos y demostrativos. Los sensores utilizados no sustituyen detectores de humo, gas o sistemas contra incendios certificados para una vivienda real.</p></blockquote><hr><h2>Componentes principales</h2>
+Cantidad | Componente | Modelo | Función
+-- | -- | -- | --
+1 | Microcontrolador | ESP32 DevKit V1 | Adquirir y procesar las lecturas de los sensores, evaluar el nivel de riesgo, controlar actuadores y establecer comunicación mediante Wi-Fi.
+1 | Sensor ambiental | BME680 | Medir temperatura, humedad, presión y cambios relacionados con la calidad del aire.
+1 | Sensor de humo y gases | MQ-2 | Detectar cambios asociados con humo y determinados gases combustibles o inflamables.
+1 | Sensor de flama | KY-026 | Detectar radiación infrarroja asociada con la presencia de una llama.
+1 | Módulo GPS | NEO-6M | Obtener las coordenadas geográficas del dispositivo.
+1 | Pantalla | LCD 16x2 I2C | Mostrar localmente las mediciones, estado del sistema y nivel de riesgo.
+1 | Buzzer | Buzzer activo | Generar una alarma sonora ante condiciones de riesgo.
+3 | LED | Verde, amarillo y rojo | Representar visualmente los diferentes niveles de riesgo.
+1 | Pulsador | Push button | Permitir realizar pruebas y silenciar o restablecer la alarma según la lógica implementada.
+1 | Bomba de agua | Bomba DC de 5 V | Impulsar agua hacia el sistema de aspersión como mecanismo demostrativo de respuesta.
+1 | Sistema de aspersión | Microaspersor / boquilla nebulizadora | Distribuir el agua proporcionada por la bomba.
+2 | Servomotor | Servo compatible con ESP32 | Representar la apertura o cierre de puertas dentro del prototipo.
+Varios | Resistencias | 220 Ω | Limitar la corriente de los LED y protegerlos.
+1 | Protoboard | Tamaño mediano | Facilitar el montaje temporal de los componentes electrónicos.
+Varios | Cables | Jumper M-M, M-H y H-H | Realizar las conexiones eléctricas entre sensores, actuadores y ESP32.
+1 | Cable USB | Compatible con ESP32 | Programar y alimentar el microcontrolador.
+1 | Fuente de alimentación | 5 V | Proporcionar alimentación a los componentes que lo requieran.
+1 | Depósito | Recipiente para agua | Almacenar el agua utilizada por la bomba durante la demostración.
+1 | Vivienda a escala | Prototipo físico | Representar el espacio interior de una vivienda para realizar las pruebas del sistema.
 
-# Materiales y componentes
-
-Para desarrollar el prototipo del sistema IoT de detección de incendios se utilizaron componentes electrónicos capaces de medir temperatura, humo, gases y presencia de flama. También se incorporaron elementos para procesar la información y emitir alertas en notificaciones.
-
-## Componentes principales
-
-| Cantidad | Componente | Modelo sugerido | Función |
-|---:|---|---|---|
-| 1 | Microcontrolador | ESP32 DevKit | Recibir y procesar las lecturas de los sensores, controlar las alarmas y enviar información mediante Wi-Fi. |
-| 1 | Sensor de humo y gas | MQ-2 | Detectar humo y gases inflamables como gas LP, metano y butano. |
-| 1 | Sensor de flama | KY-026 | Identificar radiación infrarroja relacionada con la presencia de una llama. |
-| 1 | Sensor de temperatura y humedad | DHT11 o DHT22 | Monitorear cambios de temperatura y humedad dentro de la vivienda. |
-| Varios | Indicadores LED | LED verde, amarillo y rojo | Representar visualmente el estado normal, de advertencia o de peligro. |
-| 3 | Resistencias | 220 Ω | Limitar la corriente que circula por los LED. |
-| 1 | Protoboard | Tamaño mediano | Permitir la conexión temporal de los componentes sin necesidad de soldarlos. |
-| Varios | Cables de conexión | Jumper macho-macho y macho-hembra | Comunicar eléctricamente el ESP32 con los sensores y actuadores. |
-| 1 | Cable de alimentación | USB compatible con ESP32 | Programar y alimentar el microcontrolador ESP32. |
-| 1 | Fuente de alimentación | 5 V regulados | Proporcionar energía estable al prototipo. |
-| 1 | Casita | Replica a escala de un espacio de vivienda | Proteger los componentes permitiendo monitorear las variables replicando la función dentro de una vivienda. |
-
-## Descripción de los componentes
-
-### ESP32
-
-El ESP32 será el componente principal del sistema. Se encargará de leer los sensores, comparar los valores con los niveles establecidos y determinar si existe una posible condición de riesgo.
-
-Se seleccionó porque incorpora conexión Wi-Fi y Bluetooth, cuenta con entradas analógicas y digitales y posee suficiente capacidad para controlar varios sensores y actuadores. Su conectividad permitirá enviar las mediciones y alertas a una plataforma IoT.
-
-### Sensor MQ-135
-
-**¿Qué es?**
-
-> El sensor MQ-135 es un sensor utilizado para detectar cambios en la calidad del aire y la presencia de determinados gases. En este proyecto se utilizará para monitorear la concentración de humo dentro de una vivienda y detectar posibles indicios de incendio.
-
-**¿Cómo funciona?**
-
-> El sensor detecta cambios en la concentración de sustancias presentes en el aire y genera una señal eléctrica que puede ser interpretada por el ESP32.
-
-> Dentro del sistema, el sensor monitorea continuamente la concentración de humo. Los valores obtenidos son enviados al ESP32, que los adquiere y transmite hacia el equipo de monitoreo.
-
-**¿Cómo se implementaría?**
-
-> El sensor MQ-135 se conectará al módulo ESP32. El sensor realizará el monitoreo de la concentración de humo presente en el ambiente.
-
-> El ESP32 se encargará de adquirir la información proporcionada por el sensor y transmitirla hacia el equipo de monitoreo.
-
-**Entrada**
-
-> La entrada del sensor corresponde al aire del ambiente, en el cual se encuentran las sustancias y gases que serán detectados.
-
-**Salida**
-
-> La salida del sensor es una señal eléctrica que representa los cambios detectados en el ambiente. Esta información puede ser leída por el ESP32 para obtener los valores correspondientes a la concentración detectada.
-
-**Funciones y comandos utilizados**
-
-- `analogRead()`: permite realizar la lectura de una señal analógica proveniente del sensor.
-- `digitalRead()`: permite realizar la lectura de una señal digital del módulo.
-- `pinMode()`: permite configurar el pin del ESP32 como entrada.
-- `Serial.begin()`: inicia la comunicación serial.
-- `Serial.println()`: permite mostrar los valores obtenidos por el sensor.
-- `if`: permite comparar los valores obtenidos con los límites definidos.
-
-**Características**
-
-- Detecta determinados gases presentes en el aire.
-- Permite detectar cambios en la calidad del aire.
-- Permite monitorear la concentración de humo.
-- Cuenta con salida analógica.
-- Puede contar con salida digital.
-- Puede conectarse al ESP32.
-- Requiere un periodo de calentamiento para obtener lecturas más estables.
-
-**Función dentro del proyecto**
-
-> El sensor MQ-135 tiene como función monitorear la concentración de humo dentro de la vivienda. La información obtenida será adquirida por el ESP32 y transmitida hacia el equipo de monitoreo para identificar condiciones normales o posibles indicios de incendio.
-
-### Sensor de flama KY-026
-
-El sensor KY-026 detecta radiación infrarroja producida por una llama. Se utilizará como una señal complementaria para comprobar la posible presencia de fuego.
-
-Su funcionamiento depende de que la llama se encuentre dentro de su campo de visión. Por este motivo, no debe utilizarse como el único mecanismo de detección.
-
-### Sensor DHT11 o DHT22
-
-Este sensor permitirá medir la temperatura y la humedad del ambiente. Un incremento considerable de temperatura puede representar una condición anormal, especialmente cuando también se detecta humo, gas o una flama.
-
-El DHT11 es económico y suficiente para una demostración básica. El DHT22 puede utilizarse si se requiere mayor precisión y un intervalo de medición más amplio.
-
-### Buzzer
-
-El buzzer funcionará como alarma local. Cuando el ESP32 detecte una condición peligrosa, lo activará para alertar a las personas que se encuentren dentro de la vivienda.
-
-La alarma local deberá funcionar aunque el sistema no tenga conexión a Internet.
-
-### Indicadores LED
-
-Los indicadores LED mostrarán el estado del sistema
-
-## Materiales para montaje
-
-Además de los componentes electrónicos, se necesitarán los siguientes materiales:
-
-- Protoboard.
-- Cables jumper (Macho - Hembra / Hembra - Hembra / Macho - Macho)
-- Resistencias de 220 Ω.
-- Cable USB.
-- Prototipo físico a escala de una vivienda o espacio departamental
-- Cinta Aislante
-- Multímetro para verificar voltajes
-
-## Herramientas de software
-
-| Software o servicio | Utilidad |
-|---|---|
-| Arduino IDE | Programación y carga del código en el ESP32. |
-| Lenguaje C/C++ | Lectura de sensores y programación de la lógica de detección. |
-| Monitor serial | Visualización y comprobación de las mediciones durante las pruebas. |
-| GitHub | Control de versiones, almacenamiento del código y documentación del proyecto. |
-
-La plataforma IoT definitiva será seleccionada de acuerdo con los requerimientos del proyecto. Para la primera versión se priorizarán la lectura de sensores y la activación de la alarma local.
-
-## Componentes opcionales
-
-En versiones posteriores se podrían incorporar:
-
-- Pantalla OLED para mostrar las mediciones.
-- Memoria microSD para guardar información sin conexión.
-- Relé para controlar un extractor.
-- Batería de respaldo.
-- Aplicación móvil para recibir notificaciones.
-- Cámara para comprobar visualmente la presencia de fuego.
-
-Los actuadores que controlen equipos eléctricos, válvulas o sistemas de extinción necesitarán aislamiento, protecciones y una revisión técnica adicional.
+<hr><h1>Comunicación entre los componentes</h1><p>La comunicación general del sistema seguirá la siguiente arquitectura:</p><pre><code class="language-text">┌──────────────────────────────┐
+│          SENSORES            │
+│                              │
+│ BME680   MQ-2   KY-026       │
+│ GPS NEO-6M                   │
+└──────────────┬───────────────┘
+               │
+               ▼
+┌──────────────────────────────┐
+│            ESP32             │
+│                              │
+│ Adquisición                  │
+│ Procesamiento                │
+│ Evaluación de riesgo         │
+│ Control de actuadores        │
+└──────────────┬───────────────┘
+               │ Wi-Fi
+               ▼
+┌──────────────────────────────┐
+│        MQTT BROKER           │
+└──────────────┬───────────────┘
+               │
+               ▼
+┌──────────────────────────────┐
+│       SPRING BOOT            │
+│          Backend             │
+│          REST API            │
+└──────────────┬───────────────┘
+               │
+        ┌──────┴──────┐
+        ▼             ▼
+   ┌─────────┐   ┌────────────┐
+   │  MySQL  │   │ Aplicación │
+   │         │   │    Web     │
+   └─────────┘   └────────────┘
+</code></pre><p>Para el control remoto de los actuadores, la comunicación seguirá el sentido inverso:</p><pre><code class="language-text">Aplicación Web
+      │
+      ▼
+  REST API
+      │
+      ▼
+ Spring Boot
+      │
+      ▼
+ MQTT Broker
+      │
+      ▼
+    ESP32
+      │
+      ├──────► Buzzer
+      ├──────► LED
+      ├──────► LCD
+      ├──────► Servomotores
+      └──────► Bomba de agua
+</code></pre><hr><h1>Componentes opcionales para futuras versiones</h1><p>El sistema podrá ampliarse posteriormente con componentes adicionales como:</p><ul><li><p>Detector de humo certificado.</p></li><li><p>Sensor de monóxido de carbono.</p></li><li><p>Cámara para verificación visual.</p></li><li><p>Memoria microSD para almacenamiento local.</p></li><li><p>Batería de respaldo.</p></li><li><p>Módulo GSM/4G para comunicación cuando no exista Wi-Fi.</p></li><li><p>Pantalla OLED.</p></li><li><p>Aplicación móvil.</p></li><li><p>Sensor adicional de temperatura.</p></li><li><p>Mayor cantidad de sensores distribuidos en diferentes habitaciones.</p></li></ul><p>La incorporación de nuevos componentes deberá realizarse considerando la capacidad de alimentación del sistema, disponibilidad de pines del ESP32, protocolos de comunicación, aislamiento eléctrico y requisitos de seguridad.</p></body></html><!--EndFragment-->
+</body>
+</html>
 
 ## Referencia
 
