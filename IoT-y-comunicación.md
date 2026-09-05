@@ -7,3 +7,31 @@ En este proyecto, el concepto de IoT se aplica mediante un dispositivo basado en
 La información recopilada no permanece únicamente dentro del ESP32, sino que se transmite por medio de una red Wi-Fi hacia otros servicios. Esto permite visualizar las mediciones desde una aplicación web, conservar un historial en una base de datos y generar alertas cuando se detectan condiciones que puedan estar relacionadas con un posible incendio.
 
 Además del monitoreo, el sistema incluye actuadores que pueden ejecutar diferentes acciones de respuesta, como activar una bomba de agua, encender indicadores visuales, emitir una alerta sonora o mover servomotores para representar la apertura de puertas.
+
+## Elementos que participan en la comunicación
+
+La comunicación del sistema estará formada por diferentes componentes electrónicos y de software. Cada uno participará en la recopilación, transmisión, procesamiento o visualización de la información.
+
+Los sensores serán los encargados de obtener las variables ambientales relacionadas con una posible situación de incendio. El ESP32 recibirá estas mediciones y funcionará como el principal dispositivo de procesamiento y comunicación. Por otra parte, el servidor tendrá la función de recibir y administrar la información, mientras que la aplicación web permitirá presentarla al usuario.
+
+De manera general, los elementos que participarán en la comunicación serán:
+
+* Sensores ambientales y de detección.
+* Microcontrolador ESP32.
+* Red Wi-Fi.
+* Broker MQTT.
+* Backend desarrollado con Spring Boot.
+* Base de datos MySQL.
+* API REST.
+* Aplicación web.
+* Actuadores de alerta y respuesta.
+
+La manera específica en que se comunicarán estos componentes se definirá conforme avance el desarrollo y se realicen las primeras pruebas del prototipo.
+
+## Función del ESP32 dentro del sistema
+
+El ESP32 funcionará como la unidad central de la parte electrónica del proyecto. Su función será recibir las señales generadas por los sensores, procesar inicialmente las mediciones y establecer una conexión con los servicios externos mediante Wi-Fi.
+
+Además de transmitir la información, el ESP32 podrá controlar los actuadores incluidos en el prototipo, y dependiendo de las condiciones detectadas, podrá encender indicadores, activar una alerta sonora, mostrar mensajes en la pantalla LCD, controlar la bomba de agua o mover los servomotores.
+
+La conexión inalámbrica que viene integrada con del ESP32 permite utilizarlo en aplicaciones IoT sin incorporar un módulo Wi-Fi adicional, es por ello que sirve como una alternativa adecuada para desarrollar un sistema de monitoreo experimental y de manera académica.
